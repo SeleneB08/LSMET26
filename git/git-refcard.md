@@ -17,3 +17,8 @@
 ## Examiner les changements
 
 ## Créer une nouvelle version
+
+## Apporter des modification 
+* git add 
+* git rm
+* git commit -m
